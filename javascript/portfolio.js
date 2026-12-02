@@ -370,4 +370,3 @@ const PortfolioManager = {
 };
 
 PortfolioManager.load_popup_elements();
-PortfolioManager.is_last();	
