@@ -7,7 +7,8 @@ const all_images = [
     // paintings
     [
         'graphics/portfolio/possession1.jpeg',
-        'graphics/portfolio/alebrije_study_1.JPG'
+        'graphics/portfolio/alebrije_study_1.JPG',
+        'graphics/portfolio/sagittarius.jpg'
     ],
     // drawings
     [],
@@ -29,7 +30,8 @@ const all_titles = [
     // paintings
     [
     "Possession #1",
-    "Alebrije Study"
+    "Alebrije Study",
+    "Sagittarius"
     ],
     // drawings
     [],
@@ -51,7 +53,8 @@ const all_texts = [
     // paintings
     [
     '"Possession #1"\nOil Paint on 16inx20in Canvas\n2026',
-    '"Alebrije Study"\nOil Paint on 6inx4in Canvas\n2026'
+    '"Alebrije Study"\nOil Paint on 6inx4in Canvas\n2026',
+    '"Sagittarius"\nOil Paint on 9inx12in Canvas\n2026'
     ],
     // drawings
     [],
